@@ -19,5 +19,5 @@ Designed for direct import/use in security environments:
 - Supply Chain attack Notepad++: https://securelist.com/notepad-supply-chain-attack/118708/
 - UNC2814: https://cloud.google.com/blog/topics/threat-intelligence/disrupting-gridtide-global-espionage-campaign
 
-Made with ❤️ by [Awais Munir](https://www.linkedin.com/in/iawais/)
+Made with ❤️ by [Awais Munir](https://www.linkedin.com/in/a2awais/)
 
